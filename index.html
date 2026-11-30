@@ -49,7 +49,7 @@ section{position:relative}
 #hero{min-height:100svh;display:flex;align-items:flex-start;justify-content:center;text-align:center;padding-top:14vh}
 #hero h1{font-size:clamp(40px,7.2vw,92px);margin:16px auto 0;max-width:15ch}
 #hero .foot{position:absolute;left:0;right:0;bottom:48px;display:flex;flex-direction:column;align-items:center;gap:14px}
-.hint{font:400 11px/1.4 "JetBrains Mono",monospace;letter-spacing:.18em;text-transform:uppercase;color:var(--mute)}
+.hint{display:inline-block;font:500 12px/1.4 "JetBrains Mono",monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--fg);background:rgba(6,7,22,.55);border:1px solid var(--line);border-radius:999px;padding:8px 16px;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
 @media (max-width:640px){#hero{padding-top:12vh}#hero .foot{bottom:56px}}
 
 .nums{display:flex;flex-wrap:wrap;gap:8px 28px;margin:20px 0 6px}
@@ -58,7 +58,7 @@ section{position:relative}
 .list{list-style:none;padding:0;margin-top:14px;border-top:1px solid var(--line)}
 .list a{display:grid;grid-template-columns:1fr auto;gap:12px;padding:11px 0;border-bottom:1px solid var(--line);text-decoration:none;font-size:15.5px}
 .list em{font-style:normal;color:var(--acc)}
-@media (max-width:899px){.list li:nth-child(n+4){display:none}}
+@media (max-width:899px){.list li:nth-child(n+3){display:none}.txt h2{font-size:34px;margin:10px 0 8px}.txt p{font-size:15px}.nums{margin:12px 0 2px;gap:6px 22px}.nums div b{font-size:28px}.huge{font-size:84px}.proof{margin-top:10px}.stick{padding-bottom:40px}.thumbs{max-width:240px}}
 .huge{font-weight:200;font-size:clamp(110px,22vw,230px);line-height:.8;letter-spacing:-.06em;background:linear-gradient(180deg,#fff,rgba(143,125,255,.35));-webkit-background-clip:text;background-clip:text;color:transparent;margin-left:-.05em}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
 .chips span{border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:13.5px}
@@ -99,10 +99,11 @@ footer p{max-width:86ch}
   </div></section>
 
   <section class="ch" id="riscei"><div class="stick"><div class="wrap"><div class="txt">
-    <div class="kick"><b>01</b> · @riscei · Valorant</div>
-    <h2 class="disp">Clips people replay.</h2>
-    <p>I main Sage and I post the proof. Every clip has a hook, a payoff and a reason to watch it twice.</p>
-    <div class="nums"><div><b>99M+</b><span>Views</span></div><div><b>164.9K</b><span>Followers</span></div><div><b>24</b><span>Past a million</span></div></div>
+    <div class="kick"><b>01</b> · @riscei · Gaming channel</div>
+    <h2 class="disp">99 million views.</h2>
+    <p>Riscei is my channel for <b>Valorant</b>, one of the most played competitive video games. I post short clips of tricks most players have never seen, built so people watch twice and send them to a friend.</p>
+    <div class="nums"><div><b>164.9K</b><span>Followers</span></div><div><b>10.2M</b><span>Likes</span></div><div><b>24</b><span>Videos past 1M</span></div></div>
+    <p class="proof">I know how to hook someone in the first second, and how to read the numbers after.</p>
     <ol class="list">
       <li><a class="hot" href="https://www.tiktok.com/@riscei/video/7219430061529697582" target="_blank" rel="noopener"><span>Valorant but with shaders</span><em>7.3M</em></a></li>
       <li><a class="hot" href="https://www.tiktok.com/@riscei/video/7350701212406156574" target="_blank" rel="noopener"><span>They don't teach my double satchels anymore</span><em>4.7M</em></a></li>
@@ -115,25 +116,25 @@ footer p{max-width:86ch}
     <div class="kick"><b>02</b> · Brand partners</div>
     <div class="huge">6</div>
     <h2 class="disp">Brands trust me with their product.</h2>
-    <p>Keyboards, mice and audio. My IQUNIX keyboard video passed <b>2.1 million views</b>.</p>
+    <p>Gaming hardware companies send me keyboards, mice and earbuds to feature. I turn them into videos people choose to watch. One keyboard video passed <b>2.1 million views</b>.</p>
     <div class="chips"><span><i>Keyboards</i>IQUNIX</span><span><i>Mice</i>ATK</span><span><i>Audio</i>Moondrop</span><span>GravaStar</span></div>
-    <p class="proof">I can present a product and still keep people watching.</p>
+    <p class="proof">I can sell a product without it feeling like an ad.</p>
   </div></div></div></section>
 
   <section class="ch" id="chars"><div class="stick"><div class="wrap"><div class="txt">
     <div class="kick"><b>03</b> · Characters</div>
     <h2 class="disp">Then I built my own.</h2>
     <div class="duo">
-      <div><h3>Beepo Cat</h3><p>A 3D character, half bee and half cat, made from nothing. One new short every day. <b>29K followers in month one.</b></p><div class="thumbs"><img data-k="b1" alt="A Beepo Cat video cover"><img data-k="b2" alt="A Beepo Cat video cover"><img data-k="b3" alt="A Beepo Cat video cover"></div></div>
-      <div><h3>Noodle &amp; Pip</h3><p>Two 3D cats in one-minute films. I am part of the team behind them. <b>44K followers.</b></p></div>
+      <div><h3>Beepo Cat</h3><p>A cartoon character I created: half bee, half cat. I post a new short video with him every day, and I built his website and shop. <b>29K followers in the first month.</b></p><div class="thumbs"><img data-k="b1" alt="A Beepo Cat video cover"><img data-k="b2" alt="A Beepo Cat video cover"><img data-k="b3" alt="A Beepo Cat video cover"></div></div>
+      <div><h3>Noodle &amp; Pip</h3><p>A second series: two animated cats in one-minute films. I am part of the team behind them. <b>44K followers.</b></p></div>
     </div>
-    <p class="proof">I can start a brand from zero and post every single day.</p>
+    <p class="proof">I can start a brand from zero and show up every single day.</p>
   </div></div></div></section>
 
   <section class="ch" id="builds"><div class="stick"><div class="wrap right"><div class="txt">
     <div class="kick"><b>04</b> · Web and 3D builds</div>
     <h2 class="disp">Sites you can play with.</h2>
-    <p>Working sites, built this month. I direct and build them with AI coding tools.</p>
+    <p>I also build interactive 3D websites like this one, by directing AI coding tools. These are working pages, not pictures.</p>
     <div class="cases">
       <a class="hot" href="bento3d.html"><img data-k="bento" alt="A cedar bento box drawn in 3D"><span>Bento that packs itself</span></a>
       <div class="case"><img data-k="ev63" alt="A black keyboard drawn in 3D"><span>Keyboard that comes apart</span></div>
@@ -145,13 +146,14 @@ footer p{max-width:86ch}
     <div class="kick"><b>05</b> · Why hire me</div>
     <div class="why">
       <div><b>164.9K</b><span>I grow audiences from zero. 164.9K followers on Riscei, and 29K on Beepo in its first month.</span></div>
-      <div><b>99M+</b><span>I know what gets replayed. 24 of my videos passed a million views each.</span></div>
+      <div><b>99M+</b><span>I know what gets watched twice. 24 of my videos passed a million views each.</span></div>
       <div><b>6 brands</b><span>Companies trust me with their product, including IQUNIX, ATK and Moondrop.</span></div>
       <div><b>Solo</b><span>I do the whole job myself: idea, shoot, edit, post, then the analytics.</span></div>
     </div>
     <h2 class="disp">Let's work together.</h2>
-    <p style="color:var(--mute);margin:14px 0 22px">Open to social media marketing and content roles. Based in Hawaii.</p>
-    <div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn fill" href="https://linktr.ee/riscei" target="_blank" rel="noopener">Get in touch</a><a class="btn" href="https://www.tiktok.com/@riscei" target="_blank" rel="noopener">@riscei</a><a class="btn" href="https://beepocat.com" target="_blank" rel="noopener">beepocat.com</a></div>
+    <p style="color:var(--mute);margin:14px 0 8px">Open to social media, content and marketing roles. Based in Hawaii.</p>
+    <p style="margin:0 0 22px"><a class="hot" href="mailto:bryceknishida@gmail.com" style="font-size:clamp(18px,3.4vw,26px);font-weight:300;text-decoration-color:var(--acc);text-underline-offset:6px">bryceknishida@gmail.com</a></p>
+    <div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn fill" href="mailto:bryceknishida@gmail.com">Email me</a><a class="btn" href="https://www.tiktok.com/@riscei" target="_blank" rel="noopener">@riscei</a><a class="btn" href="https://beepocat.com" target="_blank" rel="noopener">beepocat.com</a></div>
   </div></section>
 </main>
 <footer><div class="wrap">
@@ -4250,7 +4252,7 @@ var bones=[],byName={},skin,rimMat;
     sh.vertexShader='varying float vRestY;\n'+sh.vertexShader.replace('#include <begin_vertex>','#include <begin_vertex>\nvRestY=position.y;');
     sh.fragmentShader='uniform vec3 uRim;uniform vec3 uRim2;varying float vRestY;\n'+sh.fragmentShader.replace('#include <opaque_fragment>','diffuseColor.a*=1.0-smoothstep(0.018,0.058,vRestY);float fr=pow(1.0-clamp(abs(dot(normalize(normal),normalize(vViewPosition))),0.0,1.0),2.6);outgoingLight+=uRim*fr+uRim2*pow(fr,3.0);\n#include <opaque_fragment>')};
   rimMat.transparent=true;
-  var wg=new T.Sprite(new T.SpriteMaterial({map:dotTex,color:new T.Color(VIO).multiplyScalar(1.2),transparent:true,opacity:.5,depthWrite:false,blending:T.AdditiveBlending}));wg.scale.set(.085,.034,1);wg.position.set(.022,.072,0);handIn.add(wg);
+  var wg=new T.Sprite(new T.SpriteMaterial({map:dotTex,color:new T.Color(VIO).multiplyScalar(1.2),transparent:true,opacity:.5,depthWrite:false,blending:T.AdditiveBlending}));wg.scale.set(.085,.034,1);wg.position.set(.036,.056,.012);handIn.add(wg);
   skin=new T.SkinnedMesh(g,rimMat);skin.frustumCulled=false;handIn.add(skin);
   skin.bind(new T.Skeleton(bones,inv),new T.Matrix4());
   bones.forEach(function(o){o.userData.q0=o.quaternion.clone()})})();
@@ -4348,15 +4350,15 @@ var gear=new T.Group();scene.add(gear);
   ear.position.set(-21.5,0,3);ear.rotation.y=.4;gear.add(ear)})();
 
 /* ---------- post: real bloom ---------- */
-var composer=new T.EffectComposer(renderer);composer.addPass(new T.RenderPass(scene,cam));
+var composer=new T.EffectComposer(renderer,new T.WebGLRenderTarget(4,4,{type:T.HalfFloatType,samples:4}));composer.addPass(new T.RenderPass(scene,cam));
 var bloom=new T.UnrealBloomPass(new T.Vector2(256,256),small?.38:.44,.7,.86);composer.addPass(bloom);composer.addPass(new T.OutputPass());
 
 /* ---------- camera script ---------- */
 var CUES={
  wide:[{t:[0,.03,0],d:1.0,yaw:0,pitch:.08,ox:0,oy:-.09},{t:[0,.03,0],d:.92,yaw:-.3,pitch:.1,ox:.2,oy:0},{t:[0,.0,0],d:1.1,yaw:.32,pitch:.2,ox:-.2,oy:0},{t:[0,.03,0],d:.92,yaw:-.34,pitch:.06,ox:.2,oy:0},{t:[0,.03,0],d:1.0,yaw:.3,pitch:.1,ox:-.2,oy:0},{t:[0,.03,0],d:1.25,yaw:0,pitch:.02,ox:.24,oy:-.02}],
- tall:[{t:[0,.02,0],d:1.55,yaw:0,pitch:.08,ox:0,oy:-.03},{t:[0,.02,0],d:1.8,yaw:-.3,pitch:.1,ox:0,oy:.25},{t:[0,.0,0],d:2.0,yaw:.32,pitch:.2,ox:0,oy:.25},{t:[0,.02,0],d:1.8,yaw:-.34,pitch:.06,ox:0,oy:.26},{t:[0,.02,0],d:1.9,yaw:.3,pitch:.1,ox:0,oy:.26},{t:[0,.03,0],d:1.9,yaw:0,pitch:.02,ox:0,oy:.3}]
+ tall:[{t:[0,.02,0],d:1.55,yaw:0,pitch:.08,ox:0,oy:-.03},{t:[0,.04,0],d:2.15,yaw:-.3,pitch:.1,ox:0,oy:.33},{t:[0,.04,0],d:2.2,yaw:.32,pitch:.2,ox:0,oy:.33},{t:[0,.04,0],d:2.15,yaw:-.34,pitch:.06,ox:0,oy:.33},{t:[0,.04,0],d:2.2,yaw:.3,pitch:.1,ox:0,oy:.33},{t:[0,.04,0],d:2.1,yaw:0,pitch:.02,ox:0,oy:.34}]
 };
-var W=1,H=1,tall=false,pr=Math.min(devicePixelRatio||1,small?1.5:1.75),dirty=true;
+var W=1,H=1,tall=false,pr=Math.min(devicePixelRatio||1,2),dirty=true;
 function size(){W=canvas.clientWidth||innerWidth;H=canvas.clientHeight||innerHeight;tall=W/H<.85;renderer.setPixelRatio(pr);renderer.setSize(W,H,false);composer.setPixelRatio(pr);composer.setSize(W,H);cam.aspect=W/H;cam.updateProjectionMatrix();world.material.uniforms.uRes.value.set(W*pr,H*pr);dirty=true}
 var cur={t:[0,0,0],d:1.2,yaw:0,pitch:.06,ox:0,oy:0,f:0,init:false},tg={t:[0,0,0],d:0,yaw:0,pitch:0,ox:0,oy:0,f:0};
 function target(){var y=window.scrollY||0,vh=innerHeight,f=0;for(var i=1;i<SECS.length;i++)f+=clamp((y-(SECS[i].offsetTop-vh))/vh);
